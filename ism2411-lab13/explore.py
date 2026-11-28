@@ -18,4 +18,21 @@ print(len(south))
 print(south.head())
 
 
+# Exercise 3:
 
+top5 = df.sort_values('revenue', ascending=False).head(5)
+print(top5)
+
+
+# Exercise 4:
+
+big_south = df[(df['region'] == 'South') & (df['revenue'] > 1000)]
+print(len(big_south))
+print(big_south.head())
+
+
+# Exercise 5:
+
+df['per_unit'] = df['revenue'] / df['quantity']
+print(df.head())
+print(df['per_unit'].mean())
